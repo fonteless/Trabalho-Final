@@ -1,18 +1,15 @@
 # Diario de Uso de IA
 
-Esse e o mini CRUD que eu fiz pro Projeto 1. A ideia e registrar quando,
-onde e pra que eu usei alguma ferramenta de IA em algum trabalho da
-faculdade.
+Esse é o mini CRUD que eu fiz pro Projeto Individual. A ideia é: a pessoa usa para registrar quando, onde e para que ela usou alguma ferramenta de IA em seus estudos ou trabalhos.
 
 ## O que o programa guarda
 
 Cada registro tem:
 - disciplina
 - ferramenta de IA usada
-- pra que foi usada (finalidade)
-- data (formato DD-MM-AAAA)
+- finalidade de uso
+- data em que usou
 
-Nenhum desses campos pode ficar vazio, e a data precisa ser valida.
 
 ## Como rodar
 
@@ -36,18 +33,16 @@ Na primeira vez que roda, ele cria sozinho o arquivo `diario_ia.db`
 
 ## Prints do programa rodando
 
-<!-- colar aqui os prints de cada operacao: cadastrar, listar, editar e excluir -->
+![Cadastro de registro](imagens/cadastrarregistro.png)
+
+![Listagem de registros](imagens/listarreistro.png)
+
+![Edicao de registro](imagens/editarregistro.png)
+
+![Exclusao de registro](imagens/excluirregistro.png)
+
+![sair do registro](imagens/sair.png)
 
 ## Sobre o uso de IA
 
-<!-- escrever aqui como eu usei IA nesse projeto, nas etapas de pesquisa,
-codigo e README, e o que eu revisei/mudei depois -->
-
-## Roteiro do video (ate 5 min)
-
-1. Falar rapido qual problema eu escolhi e qual entidade o CRUD tem
-2. Rodar o programa e mostrar as 4 operacoes funcionando
-3. Mostrar o banco de dados sendo criado/alterado
-4. Abrir o codigo e explicar um pedaco, tipo a funcao `data_valida` ou
-   a funcao `editar`
-5. Fechar falando sobre o uso de IA
+Eu usei a IA apenas para me auxiliar em partes do codigo, vscode e github que ainda nao domino, ideias, decisoes e a maior parte do trabalho foi eu mesmo que produzi.

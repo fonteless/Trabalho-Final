@@ -33,15 +33,15 @@ Na primeira vez que roda, ele cria sozinho o arquivo `diario_ia.db`
 
 ## Prints do programa rodando
 
-![Cadastro de registro](imagens/cadastrarregistro.png)
+![Cadastro de registro](imagens%20do%20terminal/cadastrarregistro.png)
 
-![Listagem de registros](imagens/listarreistro.png)
+![Listagem de registros](imagens%20do%20terminal/listarregistro.png)
 
-![Edicao de registro](imagens/editarregistro.png)
+![Edicao de registro](imagens%20do%20terminal/editarregistro.png)
 
-![Exclusao de registro](imagens/excluirregistro.png)
+![Exclusao de registro](imagens%20do%20terminal/excluirregistro.png)
 
-![sair do registro](imagens/sair.png)
+![sair do registro](imagens%20do%20terminal/sair.png)
 
 ## Sobre o uso de IA
 
